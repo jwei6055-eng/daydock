@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#141619"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#2A2E35" stroke-width="4"/>
+  <!-- Horizon line -->
+  <line x1="112" y1="316" x2="400" y2="316" stroke="#3A4048" stroke-width="14" stroke-linecap="round"/>
+  <!-- Quiet rising/resting jade sun arc -->
+  <path d="M 164 316 A 92 92 0 0 1 348 316" fill="none" stroke="#5EC4A8" stroke-width="24" stroke-linecap="round"/>
+  <!-- Subtle inner dot / noon marker -->
+  <circle cx="256" cy="264" r="22" fill="#5EC4A8"/>
+  <!-- Three subtle dock lines below horizon -->
+  <line x1="156" y1="364" x2="276" y2="364" stroke="#ECEEF0" stroke-width="14" stroke-linecap="round"/>
+  <line x1="312" y1="364" x2="356" y2="364" stroke="#5EC4A8" stroke-width="14" stroke-linecap="round"/>
+</svg>
